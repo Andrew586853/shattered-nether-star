@@ -847,3 +847,9 @@ java.lang.IllegalAccessException: class io.netty.util.internal.PlatformDependent
 [11Jan2026 22:56:05.172] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Dev joined the game
 [11Jan2026 22:56:05.253] [Server thread/DEBUG] [io.netty.util.internal.ThreadLocalRandom/]: -Dio.netty.initialSeedUniquifier: 0x1a851702cd77d570
 [11Jan2026 22:56:05.463] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 2 advancements
+[11Jan2026 22:56:34.574] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[11Jan2026 22:56:34.611] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[11Jan2026 22:56:34.620] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[11Jan2026 22:56:34.621] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[11Jan2026 22:56:34.622] [Server thread/DEBUG] [net.minecraftforge.common.ForgeHooks/WP]: Gathering id map for writing to world save New World
+[11Jan2026 22:56:34.632] [Server thread/DEBUG] [net.minecraftforge.common.ForgeHooks/WP]: ID Map collection complete New World
